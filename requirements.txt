@@ -4,3 +4,5 @@ python-dotenv
 langchain-groq
 ipykernel
 pydantic
+python-dotenv
+langchain-groq
